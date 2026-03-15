@@ -1,0 +1,33 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model Postit {
+  id          Int      @id @default(autoincrement())
+  content     String    @db.VarChar(1000)
+  dateCreated DateTime @default(now())
+  dateUpdated DateTime @updatedAt
+  skipCount   Int      @default(0)
+  dateSkipped DateTime @default(now())
+  deleted     Boolean  @default(false)
+  dateDeleted DateTime @default(now())
+  inQueue     Boolean  @default(false)
+  timeInQueue Int      @default(0)
+  // Relation to Sheet
+  sheet       Sheet?    @relation(fields: [sheetId], references: [id])
+  sheetId     Int?
+}
+
+model Sheet {
+  id          Int       @id @default(autoincrement())
+  title       String    @db.VarChar(100)
+  content     String    @db.VarChar(1000)
+  postits     Postit[]
+  dateCreated DateTime @default(now())
+  dateUpdated DateTime @updatedAt
+}

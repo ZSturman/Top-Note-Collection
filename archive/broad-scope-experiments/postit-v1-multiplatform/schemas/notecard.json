@@ -1,0 +1,73 @@
+{
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "title": "Notecard",
+    "type": "object",
+    "properties": {
+        "id": {
+            "type": "string",
+            "description": "The unique identifier for a notecard"
+        },
+        "title": {
+            "type": "string",
+            "description": "The title of the notecard"
+        },
+        "content": {
+            "type": "string",
+            "description": "The content of the notecard"
+        },
+        "tags": {
+            "type": "array",
+            "items": {
+                "type": "string"
+            },
+            "description": "The tags associated with the notecard"
+        },
+        "created_at": {
+            "type": "string",
+            "format": "date-time",
+            "description": "The date and time the notecard was created"
+        },
+        "updated_at": {
+            "type": "string",
+            "format": "date-time",
+            "description": "The date and time the notecard was last updated"
+        },
+        "deleted_at": {
+            "type": "string",
+            "format": "date-time",
+            "description": "The date and time the notecard was deleted"
+        },
+        "is_deleted": {
+            "type": "boolean",
+            "description": "Whether the notecard is deleted"
+        },
+        "is_queued": {
+            "type": "boolean",
+            "description": "Whether the notecard is queued"
+        },
+        "time_in_queue": {
+            "type": "integer",
+            "description": "The time the notecard has been in the queue"
+        },
+        "removed_from_queue_at": {
+            "type": "string",
+            "format": "date-time",
+            "description": "The date and time the notecard was removed from the queue"
+        },
+        "skip_count": {
+            "type": "integer",
+            "description": "The number of times the notecard has been skipped"
+        },
+        "last_skipped_in_queue_at": {
+            "type": "string",
+            "format": "date-time",
+            "description": "The date and time the notecard was skipped in the queue"
+        },
+        "user_id": {
+            "type": "string",
+            "description": "The unique identifier for the user who created the notecard"
+        }
+    },
+    "required": ["id", "title", "content", "tags", "created_at", "updated_at", "is_deleted", "is_queued", "user_id"]
+    
+}

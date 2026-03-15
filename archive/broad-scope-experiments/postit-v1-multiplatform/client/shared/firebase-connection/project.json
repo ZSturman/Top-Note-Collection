@@ -1,0 +1,19 @@
+{
+  "name": "firebase-connection",
+  "$schema": "../../node_modules/nx/schemas/project-schema.json",
+  "sourceRoot": "shared/firebase-connection/src",
+  "projectType": "library",
+  "tags": [],
+  "targets": {
+    "build": {
+      "executor": "@nx/js:tsc",
+      "outputs": ["{options.outputPath}"],
+      "options": {
+        "outputPath": "dist/shared/firebase-connection",
+        "main": "shared/firebase-connection/src/index.ts",
+        "tsConfig": "shared/firebase-connection/tsconfig.lib.json",
+        "assets": ["shared/firebase-connection/*.md"]
+      }
+    }
+  }
+}

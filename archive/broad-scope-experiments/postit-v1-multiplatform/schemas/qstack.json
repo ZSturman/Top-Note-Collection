@@ -1,0 +1,22 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Queue Stack",
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "string",
+      "description": "The unique identifier for the queue stack."
+    },
+    "notecards": {
+        "type": "array",
+        "items": {
+        "$ref": "notecard.json"
+        }
+    },
+    "user_id": {
+      "type": "string",
+      "description": "The unique identifier for the user."
+    }
+  },
+    "required": ["id", "user_id"]
+}

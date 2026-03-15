@@ -1,0 +1,145 @@
+{
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "title": "User",
+    "type": "object",
+    "properties": {
+      "id": {
+        "type": "string",
+        "description": "The unique identifier for a user"
+      },
+      "name": {
+        "type": "object",
+        "properties": {
+          "first": {
+            "type": "string",
+            "description": "First name of the user"
+          },
+          "last": {
+            "type": "string",
+            "description": "Last name of the user"
+          },
+          "middle": {
+            "type": "string",
+            "description": "Middle name of the user",
+            "nullable": true
+          }
+        },
+        "required": ["first", "last"]
+      },
+      "email": {
+        "type": "string",
+        "format": "email",
+        "description": "User's email address"
+      },
+      "password": {
+        "type": "string",
+        "description": "User's password"
+      },
+      "dob": {
+        "type": "string",
+        "format": "date",
+        "description": "Date of birth of the user"
+      },
+      "role": {
+        "type": "string",
+        "description": "Role of the user within the system"
+      },
+      "verified": {
+        "type": "boolean",
+        "description": "Status of the user's email verification"
+      },
+      "deleted": {
+        "type": "boolean",
+        "description": "Flag indicating if the user is marked as deleted"
+      },
+      "loggedIn": {
+        "type": "boolean",
+        "description": "Flag indicating user's logged in status"
+      },
+      "dates": {
+        "type": "object",
+        "properties": {
+          "created": {
+            "type": "string",
+            "format": "date-time",
+            "description": "Timestamp when the user was created"
+          },
+          "updated": {
+            "type": "string",
+            "format": "date-time",
+            "description": "Timestamp when the user was last updated"
+          },
+          "deleted": {
+            "type": "string",
+            "format": "date-time",
+            "description": "Timestamp when the user was deleted",
+            "nullable": true
+          }
+        }
+      },
+      "image": {
+        "type": "string",
+        "description": "URL to the user's profile image"
+      },
+      "preferences": {
+        "$ref": "#/definitions/preferences"
+      },
+      "tags": {
+        "$ref": "tags.json"
+      },
+      "notecards": {
+        "$ref": "notecards.json"
+      },
+      "sheets": {
+        "$ref": "sheets.json"
+      },
+      "qstack": {
+        "$ref": "qstack.json"
+      },
+      "notebooks": {
+        "$ref": "notebooks.json"
+      },
+      "projects": {
+        "$ref": "projects.json"
+      }
+    },
+    "required": ["id", "name", "email", "password", "dob", "role", "verified", "loggedIn", "dates", "image"],
+    "definitions": {
+      "preferences": {
+        "$id": "#preferences",
+        "type": "object",
+        "properties": {
+          "theme": {
+            "type": "string",
+            "description": "User's theme preference"
+          },
+          "language": {
+            "type": "string",
+            "description": "User's language preference"
+          },
+          "notifications": {
+            "type": "boolean",
+            "description": "Whether the user wants notifications enabled"
+          },
+          "email": {
+            "type": "boolean",
+            "description": "Whether the user wants email notifications"
+          },
+          "sms": {
+            "type": "boolean",
+            "description": "Whether the user wants SMS notifications"
+          },
+          "push": {
+            "type": "boolean",
+            "description": "Whether the user wants push notifications"
+          },
+          "phone": {
+            "type": "boolean",
+            "description": "Whether the user wants phone call notifications"
+          }
+        },
+        "required": ["theme", "language", "notifications", "email", "sms", "push", "phone"]
+      }
+    }
+  }
+  

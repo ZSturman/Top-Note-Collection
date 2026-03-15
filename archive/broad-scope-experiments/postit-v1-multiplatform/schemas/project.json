@@ -1,0 +1,43 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Project",
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "string"
+    },
+    "name": {
+      "type": "string"
+    },
+    "notecards": {
+      "type": "array",
+      "items": {
+        "$ref": "notecard.json"
+      }
+    },
+    "tags": {
+      "type": "array",
+      "items": {
+        "$ref": "tag.json"
+      }
+    },
+    "notebooks": {
+      "type": "array",
+      "items": {
+        "$ref": "notebook.json"
+      }
+    },
+    "created_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "updated_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "user_id": {
+      "type": "string"
+    }
+  },
+  "required": ["id", "name", "created_at", "updated_at", "user_id"]
+}

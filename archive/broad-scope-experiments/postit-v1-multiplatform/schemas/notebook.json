@@ -1,0 +1,43 @@
+{
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "title": "Notebook",
+    "type": "object",
+    "properties": {
+        "id": {
+            "type": "string",
+            "description": "The unique identifier for a notebook"
+        },
+        "name": {
+            "type": "string",
+            "description": "The name of the notebook"
+        },
+        "created_at": {
+            "type": "string",
+            "format": "date-time",
+            "description": "The date and time the notebook was created"
+        },
+        "updated_at": {
+            "type": "string",
+            "format": "date-time",
+            "description": "The date and time the notebook was last updated"
+        },
+        "sheets": {
+            "type": "array",
+            "items": {
+                "$ref": "sheet.json"
+            }
+        },
+        "tags": {
+            "type": "array",
+            "items": {
+                "$ref": "tag.json"
+            }
+        },
+        "user_id": {
+            "type": "string",
+            "description": "The unique identifier for the user who created the notebook"
+        }
+    },
+    "required": ["id", "name", "created_at", "updated_at", "sheets","user_id"]
+
+}

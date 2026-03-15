@@ -1,0 +1,50 @@
+# macOS
+.DS_Store
+
+# Editor state
+.vscode/
+.idea/
+
+# Node and web build outputs
+node_modules/
+.next/
+out/
+dist/
+build/
+.turbo/
+coverage/
+.nx/
+.expo/
+.firebase/
+
+# Python
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+env/
+*.pyc
+
+# Swift and Xcode
+DerivedData/
+.build/
+.swiftpm/
+*.xcuserstate
+xcuserdata/
+Pods/
+
+# Rust and Tauri
+target/
+
+# Environment files
+.env
+.env.*
+!.env.example
+.xcode.env.local
+google-services.json
+GoogleService-Info.plist
+
+# Logs
+*.log

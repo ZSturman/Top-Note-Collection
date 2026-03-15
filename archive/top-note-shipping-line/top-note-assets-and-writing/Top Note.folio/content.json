@@ -1,0 +1,164 @@
+{
+  "assetsFolder" : {
+    "path" : "\/Users\/zacharysturman\/Downloads\/PORTFOLIO\/Technology\/Top Note\/FolioAssets"
+  },
+  "category" : "Software",
+  "collection" : {
+    "Assets" : {
+      "images" : {
+
+      },
+      "items" : [
+        {
+          "filePath" : {
+            "id" : "027FD701-C9D4-4F97-AF1D-917E43793881",
+            "path" : "Collections\/Assets\/How_I_use_Top_Note\/9A64A5BD-7D30-4D90-AE67-E0F0C67F8E1C.bin"
+          },
+          "id" : "CC496FAE-CCFF-4B45-99E3-0B935E7AEF07",
+          "label" : "How I use Top Note",
+          "order" : 0,
+          "resource" : {
+            "category" : "app",
+            "label" : "",
+            "type" : "googlePlay",
+            "url" : ""
+          },
+          "summary" : "Adding multiple widgets",
+          "thumbnail" : {
+            "id" : "D64F58EA-ED13-4F46-93D2-DAD8A241907A",
+            "path" : ""
+          },
+          "type" : "File"
+        },
+        {
+          "filePath" : {
+            "id" : "9DBCCD58-59DB-49D3-A6A4-9383EED77710",
+            "path" : "Collections\/Assets\/Flashcards\/4A72607E-DC58-4B3F-AB24-62AEDFDF4B3B.bin"
+          },
+          "id" : "3E4FF1A8-637D-4E24-BF07-CA83F86FEBC7",
+          "label" : "Flashcards",
+          "order" : 1,
+          "resource" : {
+            "category" : "app",
+            "label" : "",
+            "type" : "googlePlay",
+            "url" : ""
+          },
+          "thumbnail" : {
+            "id" : "0550AFD1-D850-4B6F-B6B3-6C0035477523",
+            "path" : ""
+          },
+          "type" : "File"
+        },
+        {
+          "filePath" : {
+            "id" : "560F638D-258E-44C3-991C-09DC7887F79C",
+            "path" : "Collections\/Assets\/Old_Version_-_in_app\/64151973-2C2A-40D7-9085-6F1A36078C55.bin"
+          },
+          "id" : "5D2D678D-AD42-4285-8536-2EBC3CDA75CB",
+          "label" : "Old Version - in app",
+          "order" : 2,
+          "resource" : {
+            "category" : "app",
+            "label" : "",
+            "type" : "googlePlay",
+            "url" : ""
+          },
+          "summary" : "Iterating UI",
+          "thumbnail" : {
+            "id" : "FAEC8F5D-C18B-4926-BF87-480F99C91FE0",
+            "path" : ""
+          },
+          "type" : "File"
+        },
+        {
+          "filePath" : {
+            "id" : "F014E2D6-50D7-40F6-B462-DE3E5ECF084D",
+            "path" : "Collections\/Assets\/Old_Version_-_widgets\/A932DA7B-99D7-4E74-976B-09BA07E597D2.bin"
+          },
+          "id" : "B49E7640-E603-488E-BAFE-CC4995D499B7",
+          "label" : "Old Version - widgets",
+          "order" : 3,
+          "resource" : {
+            "category" : "app",
+            "label" : "",
+            "type" : "googlePlay",
+            "url" : ""
+          },
+          "summary" : "Iterating UI",
+          "thumbnail" : {
+            "id" : "CF787A34-266B-499F-AD41-60171FE1744F",
+            "path" : ""
+          },
+          "type" : "File"
+        }
+      ]
+    }
+  },
+  "createdAt" : 773247960.782938,
+  "description" : "Top Note is a focused productivity app for people who tend to ignore reminders or feel weighed down by long to-do lists. It takes a simpler approach: one reminder, flashcard, or note at a time. You can complete it or skip it, and if you skip, it returns sooner through a spaced repetition system that keeps important things visible.\n\nThis design encourages accountability and steady progress. It helps build habits, strengthen memory, and keep personal ideas within reach—without the noise of endless lists.\n\nWhy it works\nTop Note combines two familiar ideas: single-task focus and spaced repetition. Together they keep your attention on what matters next, reinforcing memory and consistency over time.\n\nFeatures\n– One-at-a-time reminders that reduce distraction.\n– Skip and repeat so skipped items return sooner.\n– Spaced repetition flashcards for better recall.\n– Widget-first design that keeps the app close at hand.\n– Flexible note support for quotes, goals, or brief thoughts.\n– Simple setup inside the app; most use happens in the widget.\n\nBest for\n– People who often dismiss reminders.\n– Habit tracking and reinforcement.\n– Short study or review sessions.\n– Keeping a meaningful note visible through the day.\n\nTop Note makes productivity manageable by narrowing your focus. Instead of managing a list, you engage with one small task—and let time handle the rest.",
+  "domain" : "Technology",
+  "featured" : true,
+  "filePath" : "file:\/\/\/Users\/zacharysturman\/Downloads\/PORTFOLIO\/Technology\/Top%20Note\/Top%20Note.folio\/",
+  "id" : "AD76406D-450D-457B-96B4-4979A19EF490",
+  "images" : {
+    "banner" : {
+      "customAspectRatio" : [
+        900,
+        1125
+      ],
+      "id" : "ABE8DC4B-3189-4C15-8FB8-BD33E702C92C",
+      "path" : "banner.png"
+    },
+    "poster" : {
+      "customAspectRatio" : [
+        916,
+        1119
+      ],
+      "id" : "2E2B3B23-D4FC-42C7-838B-F17CB79B6CAB",
+      "path" : "poster.png"
+    },
+    "thumbnail" : {
+      "customAspectRatio" : [
+        1024,
+        1024
+      ],
+      "id" : "59C8C1A2-36F3-4320-980B-29F1D93F8F5D",
+      "path" : "thumbnail.png"
+    }
+  },
+  "isPublic" : true,
+  "mediums" : [
+    "Mobile"
+  ],
+  "phase" : "live",
+  "requiresFollowUp" : false,
+  "resources" : [
+    {
+      "category" : "app",
+      "label" : "App Store Download",
+      "type" : "iosAppStore",
+      "url" : "https:\/\/apps.apple.com\/us\/app\/top-note\/id6742725271"
+    },
+    {
+      "category" : "repository",
+      "label" : "Repo",
+      "type" : "github",
+      "url" : "https:\/\/github.com\/ZSturman\/TopNote"
+    }
+  ],
+  "status" : "done",
+  "subtitle" : "A widget based iOS app",
+  "summary" : "A widget-first productivity app that keeps you focused on what's next and only on what’s next.",
+  "tags" : [
+    "Swift",
+    "iOS",
+    "Flashcards",
+    "Focus"
+  ],
+  "title" : "Top Note",
+  "topics" : [
+    "Productivity"
+  ],
+  "updatedAt" : 787663811.258017
+}

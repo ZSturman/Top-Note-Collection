@@ -1,0 +1,31 @@
+{
+  "compileOnSave": false,
+  "compilerOptions": {
+    "rootDir": ".",
+    "sourceMap": true,
+    "declaration": false,
+    "moduleResolution": "node",
+    "emitDecoratorMetadata": true,
+    "experimentalDecorators": true,
+    "importHelpers": true,
+    "target": "es2015",
+    "module": "esnext",
+    "lib": ["es2020", "dom"],
+    "skipLibCheck": true,
+    "skipDefaultLibCheck": true,
+    "baseUrl": ".",
+    "paths": {
+      "@client/api-interface": ["shared/api-interface/src/index.ts"],
+      "@client/web/context": ["web/context/src/index.ts"],
+      "@client/data-access": ["shared/data-access/src/index.ts"],
+      "@client/firebase": ["firebase/src/index.ts"],
+      "@client/firebase-connection": [
+        "shared/firebase-connection/src/index.ts"
+      ],
+      "@client/mobile/ui": ["mobile/ui/src/index.ts"],
+      "@client/utils": ["shared/utils/src/index.ts"],
+      "@client/web/ui": ["web/ui/src/index.ts"]
+    }
+  },
+  "exclude": ["node_modules", "tmp"]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "@client/firebase-connection",
+  "version": "0.0.1",
+  "dependencies": {
+    "@react-native-async-storage/async-storage": "^1.23.1",
+    "tslib": "^2.3.0"
+  },
+  "type": "commonjs",
+  "main": "./src/index.js",
+  "typings": "./src/index.d.ts",
+  "private": true,
+  "devDependencies": {
+    "firebase": "^10.11.1"
+  }
+}

@@ -1,0 +1,44 @@
+{
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "title": "Tag",
+    "type": "object",
+    "properties": {
+        "id": {
+            "type": "string",
+            "description": "The unique identifier of the tag."
+        },
+        "verb": {
+            "type": "string",
+            "description": "The verb of the tag."
+        },
+        "name": {
+            "type": "string",
+            "description": "The name of the tag."
+        },
+        "description": {
+            "type": "string",
+            "description": "The description of the tag."
+        },
+        "created_at": {
+            "type": "string",
+            "format": "date-time",
+            "description": "The date and time when the tag was created."
+        },
+        "last_used_at": {
+            "type": "string",
+            "format": "date-time",
+            "description": "The date and time when the tag was last used."
+        },
+        "use_count": {
+            "type": "integer",
+            "description": "The number of times the tag has been used.",
+            "minimum": 0,
+            "default": 0
+        },
+        "user_id": {
+            "type": "string",
+            "description": "The unique identifier of the user who created the tag."
+        }
+    },
+    "required": ["id", "verb", "name", "description", "created_at", "last_used_at",  "user_id", "use_count"]
+}
